@@ -1,0 +1,12 @@
+# Ignorar el entorno virtual de Python
+venv/
+*.pyc
+__pycache__/
+
+# Ignorar archivos de datos grandes (si no son esenciales para la ejecución)
+# Si tu ETL-limpio.xlsx es grande, considera ignorarlo y subir solo el código
+# *.xlsx
+# *.csv
+
+# Ignorar archivos de matplotlib
+*.png
